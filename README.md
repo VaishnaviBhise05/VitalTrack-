@@ -3,43 +3,6 @@
 **A real-time health and fitness tracker that logs sleep, activity and diet, then gives you personalized weekly insights.**
 
 VitalTrack runs in any modern browser on phone or desktop. Everything you log appears instantly on all your signed-in devices, and each week the app tells you the single most useful thing to improve.
-
----
-
-## Table of Contents
-
-1. [Screenshots](#screenshots)
-2. [Features](#features)
-3. [Tech Stack](#tech-stack)
-4. [Quick Start](#quick-start)
-5. [Using the App](#using-the-app)
-6. [Project Structure](#project-structure)
-7. [Architecture](#architecture)
-8. [How the Insights Engine Works](#how-the-insights-engine-works)
-9. [REST API Reference](#rest-api-reference)
-10. [WebSocket Protocol](#websocket-protocol)
-11. [Data Model](#data-model)
-12. [Configuration](#configuration)
-13. [Testing](#testing)
-14. [Security and Privacy](#security-and-privacy)
-15. [Deployment](#deployment)
-16. [Troubleshooting](#troubleshooting)
-17. [Limitations](#limitations)
-18. [Roadmap](#roadmap)
-19. [Disclaimer](#disclaimer)
-
----
-
-## Screenshots
-
-| Sign in | Today dashboard | Live workout |
-|---|---|---|
-| ![Sign in](docs/screenshots/1_login.png) | ![Today](docs/screenshots/2_today.png) | ![Workout](docs/screenshots/3_workout_live.png) |
-
-| Log a meal | Weekly insights | Profile and goals |
-|---|---|---|
-| ![Log](docs/screenshots/4_log_meal.png) | ![Insights](docs/screenshots/5_insights.png) | ![Profile](docs/screenshots/6_profile.png) |
-
 ---
 
 ## Features
